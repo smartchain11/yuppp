@@ -1,0 +1,14 @@
+{
+    "name": "necry/php-portfolio",
+    "description": "A comprehensive PHP development portfolio for midterm project",
+    "type": "project",
+    "require": {
+        "php": ""
+    },
+    "authors": [
+        {
+            "name": "Necry",
+            "email": "necry@example.com"
+        }
+    ]
+}
